@@ -1,0 +1,21 @@
+{
+  "name": "gitignore-gen",
+  "version": "1.0.0",
+  "description": "Generate .gitignore files by stack. Supports 20+ tech templates with smart combining and auto-detection.",
+  "main": "dist/index.js",
+  "bin": {
+    "gitignore-gen": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "gitignore",
+    "generator",
+    "cli",
+    "devtools"
+  ],
+  "author": "Zakaria Kone",
+  "license": "MIT"
+}
